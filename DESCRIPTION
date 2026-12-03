@@ -1,0 +1,12 @@
+Package: routecheck
+Title: Summarize Time Spent on Service Routes
+Version: 0.1.0
+Authors@R: person("Robert", "Dees", email = "robertdees@usf.edu",
+    role = c("aut", "cre"))
+Description: Counts service stops, calculates total and average service
+    time, and finds stops that took longer than a chosen cutoff. The
+    functions work with a data frame that has one row per stop.
+License: MIT + file LICENSE
+Encoding: UTF-8
+Roxygen: list(markdown = TRUE)
+Config/roxygen2/version: 8.1.1
